@@ -22,15 +22,15 @@ End-to-end pipeline on **Databricks** that ingests drug adverse event reports fr
 
 | Project | Description | Stack |
 |---|---|---|
-| [Sales Dashboard](https://github.com/nicodatas/sales_dashboard) | Interactive dashboard analyzing $4.14M in global sales: geographic distribution, trends, and business insights | MySQL, Excel, Power BI |
-| [Customer Insights Dashboard](https://github.com/nicodatas/customer_insights_dashboard) | Customer behavior analysis from raw data to dashboard | Python, MySQL, Power BI |
+| [Sales Dashboard](https://github.com/nicodatas/sales_dashboard) | Power BI analysis of a sample dataset with $4.14M in sales, trends and business insights | Excel, Power Query, DAX, Power BI |
+| [Customer Insights Dashboard](https://github.com/nicodatas/customer_insights_dashboard) | Customer behavior analysis of 3,900 purchases, from Python cleaning to SQL KPIs and dashboard | Python, PostgreSQL, Power BI |
 
 ## Technical Skills
 
 | Area | Tools |
 |---|---|
 | **Languages** | Python, SQL |
-| **Data Engineering** | ETL/ELT, Data Pipelines, PySpark, Databricks, Medallion Architecture, Data Modeling |
+| **Data Engineering** | ETL/ELT, Batch Pipelines, PySpark, Databricks, Delta Lake, Medallion Architecture, Data Modeling |
 | **Databases** | PostgreSQL, MySQL |
 | **Data Sources** | REST APIs, JSON |
 | **Analytics & BI** | Power BI, DAX, Power Query, Excel |
@@ -43,7 +43,6 @@ Apache Airflow · dbt · Docker · Azure Data Platform
 
 ## Certifications
 
-- Associate Data Engineer (Databricks)
 - MySQL Data Analysis
 - DataCamp: Data Engineer with Python and SQL (2025)
 
