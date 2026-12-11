@@ -1,57 +1,43 @@
 # Nicolás Romero
 
-**Junior Data Engineer** · Python · SQL · PySpark · Databricks
-Building reliable, analytics-ready data pipelines · Based in Argentina (UTC-3) · Open to remote roles
+**Junior Data Engineer | Python · SQL · PySpark · Databricks**  
+I build reliable batch data pipelines and analytics products, from API ingestion and data quality checks to Delta tables and dashboards.
 
----
+Argentina (UTC−3) · Open to junior data engineering roles · Spanish (native) · English (B2+, professional working proficiency)
 
-## About Me
-
-I design and build end-to-end data pipelines: ingesting data from APIs and relational databases, transforming it with PySpark and SQL, modeling it for analytics, and delivering it through dashboards.
-
-My foundation is in data analysis, which means I build pipelines with the end user in mind: clean, documented, and ready for reporting. I am now focused on data engineering and looking for my first role on a remote team.
-
-## Featured Project
+## Featured project
 
 ### [FDA Adverse Event Analytics Pipeline](https://github.com/nicodatas/fda-adverse-event)
-End-to-end pipeline on **Databricks** that ingests drug adverse event reports from the **openFDA API** and processes them through a **medallion architecture (Bronze → Silver → Gold)**, with a published **AI/BI dashboard** on top.
 
-`Python` `PySpark` `Databricks` `REST APIs` `Medallion Architecture`
+A Databricks project that processes **929K openFDA and FAERS reports** through a Bronze → Silver → Gold Delta Lake pipeline. It includes restartable ingestion, version-aware deduplication, data quality gates, Gold-to-Silver reconciliation, and a filterable AI/BI dashboard.
 
-## Other Projects
+**[Repository](https://github.com/nicodatas/fda-adverse-event) · [Pipeline notebooks](https://github.com/nicodatas/fda-adverse-event/tree/main/notebooks) · [Dashboard definition](https://github.com/nicodatas/fda-adverse-event/blob/main/OpenFDA%20Adverse%20Event%20Intelligence%20Dashboard.lvdash.json)**
 
-| Project | Description | Stack |
+![FDA dashboard preview](https://raw.githubusercontent.com/nicodatas/fda-adverse-event/main/assets/dashboard-1-overview.png)
+
+## Other projects
+
+| Project | What it demonstrates | Stack |
 |---|---|---|
-| [Sales Dashboard](https://github.com/nicodatas/sales_dashboard) | Power BI analysis of a sample dataset with $4.14M in sales, trends and business insights | Excel, Power Query, DAX, Power BI |
-| [Customer Insights Dashboard](https://github.com/nicodatas/customer_insights_dashboard) | Customer behavior analysis of 3,900 purchases, from Python cleaning to SQL KPIs and dashboard | Python, PostgreSQL, Power BI |
+| [Sales Analytics Dashboard](https://github.com/nicodatas/sales_dashboard) | KPI modeling, DAX measures, interactive Power BI reporting, and documented data-quality caveats | Power BI, DAX, Power Query |
+| [Customer Insights Dashboard](https://github.com/nicodatas/customer_insights_dashboard) | Python data preparation, PostgreSQL analysis, Power BI, and careful limits on cross-sectional data | Python, PostgreSQL, Power BI |
 
-## Technical Skills
+## Skills
 
-| Area | Tools |
-|---|---|
-| **Languages** | Python, SQL |
-| **Data Engineering** | ETL/ELT, Batch Pipelines, PySpark, Databricks, Delta Lake, Medallion Architecture, Data Modeling |
-| **Databases** | PostgreSQL, MySQL |
-| **Data Sources** | REST APIs, JSON |
-| **Analytics & BI** | Power BI, DAX, Power Query, Excel |
-| **Libraries** | Pandas, NumPy, Matplotlib |
-| **Tooling** | Git, GitHub |
+- **Data engineering:** batch ETL/ELT, PySpark, Databricks, Delta Lake, medallion architecture, data modeling
+- **Languages:** Python, SQL
+- **Analytics:** Power BI, DAX, Power Query, Excel
+- **Data sources and databases:** REST APIs, JSON, PostgreSQL, MySQL
+- **Tools:** Git, GitHub, Pandas, NumPy, Matplotlib
 
-## Currently Learning
-
-Apache Airflow · dbt · Docker · Azure Data Platform
+**Currently learning:** Apache Airflow, dbt, Docker, Azure data platform
 
 ## Certifications
 
 - MySQL Data Analysis
 - DataCamp: Data Engineer with Python and SQL (2025)
 
-## Languages
-
-Spanish (native) · English (B2+, professional working proficiency)
-
-## Let's Connect
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/nicolasromero-data)
-- [Maven Analytics Portfolio](https://mavenshowcase.com/profile/48118380-7091-7019-3793-435e35dbc180)
-- [All repositories](https://github.com/nicodatas?tab=repositories)
+- [Maven Analytics portfolio](https://mavenshowcase.com/profile/48118380-7091-7019-3793-435e35dbc180)
