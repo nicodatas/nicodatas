@@ -1,7 +1,7 @@
 # Nicolás Romero
 
 **Junior Data Engineer · Analytics Engineer · BI & Data Analyst**  
-I build reliable batch ETL/ELT pipelines, tested dimensional data models, and decision-ready BI dashboards—combining strong SQL and analytics fundamentals with hands-on cloud, dbt, PySpark, and PostgreSQL engineering.
+I build batch ETL/ELT pipelines, tested dimensional models, and BI dashboards, combining strong SQL and analytics fundamentals with hands-on AWS S3, dbt, PySpark, Databricks, and PostgreSQL experience.
 
 Argentina (UTC−3) · Open to remote international & LATAM roles · Spanish (native) · English (B2+, professional working proficiency)
 
@@ -30,7 +30,7 @@ Batch lakehouse landing Hive-partitioned Parquet into **AWS S3** (with offline l
 ### 2. [Global FX Market Pipeline](https://github.com/nicodatas/global-fx-pyspark-pipeline)
 `Python` · `REST API` · `PySpark` · `Parquet` · `PostgreSQL 16` · `Docker` · `GitHub Actions`
 
-Ingests **27 years of real European Central Bank exchange rates (`2000–2026`, 255,634 daily rows, 45 currencies)** from the Frankfurter REST API with exponential-backoff retries, yearly chunking, incremental watermarks, and SHA-256 skip checks. Transforms Bronze JSON through Silver and Gold **PySpark** Window Functions (7d/30d moving averages, 30d volatility, 52-week range, macro shock detection), enforces **16 data quality gates**, and loads **PostgreSQL 16** via bulk `COPY` + idempotent `INSERT ... ON CONFLICT DO UPDATE` upserts—verified in CI against a live PostgreSQL 16 service container.
+Ingests **27 years of real European Central Bank exchange rates (`2000-2026`, 255,634 daily rows, 45 currencies)** from the Frankfurter REST API with exponential-backoff retries, yearly chunking, incremental watermarks, and SHA-256 skip checks. Transforms Bronze JSON through Silver and Gold **PySpark** Window Functions (7d/30d moving averages, 30d volatility, 52-week range, macro shock detection), enforces **16 data quality gates**, and loads **PostgreSQL 16** via bulk `COPY` + idempotent `INSERT ... ON CONFLICT DO UPDATE` upserts (verified in CI against a live PostgreSQL 16 service container).
 
 **[Repository](https://github.com/nicodatas/global-fx-pyspark-pipeline) · [PostgreSQL Schema](https://github.com/nicodatas/global-fx-pyspark-pipeline/blob/main/sql/schema.sql) · [Analytical SQL](https://github.com/nicodatas/global-fx-pyspark-pipeline/blob/main/sql/analytics_queries.sql)**
 
@@ -71,7 +71,7 @@ Databricks Medallion pipeline processing **929,220 real openFDA/FAERS safety rep
 
 ![Sales Analytics Dashboard](https://raw.githubusercontent.com/nicodatas/sales_dashboard/main/assets/dashboard-screenshot.png)
 
-![Customer Insights Dashboard](https://raw.githubusercontent.com/nicodatas/customer_insights_dashboard/main/assets/pasted-image.jpeg)
+![Customer Insights Dashboard](https://raw.githubusercontent.com/nicodatas/customer_insights_dashboard/main/assets/dashboard-preview.jpeg)
 
 </details>
 
@@ -81,16 +81,16 @@ Databricks Medallion pipeline processing **929,220 real openFDA/FAERS safety rep
 
 ## Technical Skills
 
-- **Core Strengths:** Advanced SQL (PostgreSQL, MySQL, DuckDB, Spark SQL — CTEs, Window Functions, optimization, dimensional modeling), Power BI (DAX, Power Query), Advanced Excel (Pivot Tables, XLOOKUP, Power Query)
+- **Core Strengths:** Advanced SQL (PostgreSQL, MySQL, DuckDB, Spark SQL: CTEs, Window Functions, optimization, dimensional modeling), Power BI (DAX, Power Query), Advanced Excel (Pivot Tables, XLOOKUP, Power Query)
 - **Data Engineering & Cloud (Hands-on Projects):** Python (REST APIs, pandas, automation), PySpark, dbt (Star Schema, incremental models, SCD Type 2, tests & lineage), AWS S3 (`boto3`, IAM), Databricks & Delta Lake, Apache Airflow (TaskFlow DAGs)
 - **Reliability, Testing & DevOps:** Data Quality Gates, Idempotency, Reconciliation, `pytest`, SQLFluff, Docker & Docker Compose, Git, GitHub Actions CI/CD
 
 ## Certifications
 
-- **Data Engineer Associate** — DataCamp *(Sep 2026; valid through Sep 2028)*
-- **Associate Data Engineer in SQL** & **Associate Data Engineer in Databricks** — DataCamp *(Sep 2026)*
-- **Knowledge Badge: Get Started with Databricks for Data Engineering** — Databricks *(Oct 2026)*
-- **MySQL Data Analysis** — Maven Analytics *(Oct 2025)*
+- **Data Engineer Associate**, DataCamp *(Sep 2026; valid through Sep 2028)*
+- **Associate Data Engineer in SQL** & **Associate Data Engineer in Databricks**, DataCamp *(Sep 2026)*
+- **Knowledge Badge: Get Started with Databricks for Data Engineering**, Databricks *(Oct 2026)*
+- **MySQL Data Analysis**, Maven Analytics *(Oct 2025)*
 
 ## Connect
 
