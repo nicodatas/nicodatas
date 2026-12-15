@@ -81,7 +81,7 @@ Databricks Medallion pipeline processing **929,220 real openFDA/FAERS safety rep
 
 ## Technical Skills
 
-- **Core Strengths:** Advanced SQL (PostgreSQL, MySQL, DuckDB, Spark SQL: CTEs, Window Functions, optimization, dimensional modeling), Power BI (DAX, Power Query), Advanced Excel (Pivot Tables, XLOOKUP, Power Query)
+- **Core Strengths:** Advanced SQL (PostgreSQL, MySQL, DuckDB, Spark SQL: CTEs, Window Functions, dimensional modeling), Power BI (DAX, Power Query), Advanced Excel (Pivot Tables, XLOOKUP, Power Query)
 - **Data Engineering & Cloud (Hands-on Projects):** Python (REST APIs, pandas, automation), PySpark, dbt (Star Schema, incremental models, SCD Type 2, tests & lineage), AWS S3 (`boto3`, IAM), Databricks & Delta Lake, Apache Airflow (TaskFlow DAGs)
 - **Reliability, Testing & DevOps:** Data Quality Gates, Idempotency, Reconciliation, `pytest`, SQLFluff, Docker & Docker Compose, Git, GitHub Actions CI/CD
 
